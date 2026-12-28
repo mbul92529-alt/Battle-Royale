@@ -1,0 +1,9 @@
+{
+  "name": "mbul-battle-royale",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser-based 3D battle royale multiplayer prototype",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"ws": "^8.18.0"},
+  "engines": {"node": ">=18"}
+}
